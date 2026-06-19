@@ -1,6 +1,6 @@
 # Hi 👋 I'm Yash
 
-🎓 Student | 💻 Web Developer | 🚀 Learning & Building Projects
+🎓 Student | 💻 Developer | 🚀 Learning & Building Projects
 
 ---
 
@@ -36,8 +36,8 @@
 ## 📂 My Projects
 - 🔹 Login & Signup System(Webpage) (PHP + MySQL)
 - 🔹 Student Registration Form
-- 🔹 Image Upload System
-- 🔹 simple website  
+- 🔹 Book-Librrary website
+- 🔹 VPN App Project 
 ---
 
 ## 📈 GitHub Stats
