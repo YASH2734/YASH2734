@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Yash Gunda Parit — Java Developer</title><desc id="desc">Illustrated dark plum and burgundy landscape banner introducing Yash Gunda Parit, a computer science student interested in Java, DSA, web development and animations.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11111d"/><stop offset="1" stop-color="#6a2547"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#edbe6f" stop-opacity=".95"/><stop offset="1" stop-color="#edbe6f" stop-opacity=".08"/></linearGradient></defs>
+<rect width="1200" height="500" rx="22" fill="url(#sky)"/><circle cx="990" cy="130" r="65" fill="url(#glow)"/><circle cx="990" cy="130" r="43" fill="#edbe6f" opacity=".72"/>
+<path d="M470 500 760 205 900 360 1050 235 1200 360V500Z" fill="#30233e"/><path d="M620 500 850 345 1000 430 1200 315V500Z" fill="#151522"/><path d="M0 420Q240 370 460 430T900 420V500H0Z" fill="#241524" opacity=".75"/>
+<text x="65" y="85" fill="#e7a1bf" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="4">HELLO, I’M</text>
+<text x="65" y="170" fill="#f2eadb" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700">Yash Gunda Parit</text>
+<text x="65" y="232" fill="#f2eadb" font-family="Arial,Helvetica,sans-serif" font-size="31">Java Developer</text>
+<text x="65" y="310" fill="#f2eadb" font-family="Arial,Helvetica,sans-serif" font-size="22">Computer Science student • Java • DSA</text>
+<text x="65" y="354" fill="#d2c3d3" font-family="Arial,Helvetica,sans-serif" font-size="20">Web development • Animations • Learning by building</text>
+</svg>
